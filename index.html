@@ -1,83 +1,450 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#fff8df">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff8df">
 <title>A Little Sorry, Asha 💗</title>
+
 <style>
-:root{--cream:#fff9e8;--ink:#51445d;--pink:#f3a9bd;--blue:#a9d8df;--gold:#f5d36b;--soft:#fffdf5}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#fff9e9,#fff5db);font-family:Georgia,'Times New Roman',serif;color:var(--ink);overflow-x:hidden}.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.heart{position:absolute;bottom:-40px;opacity:.55;animation:float linear infinite;font-size:18px}@keyframes float{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:28px 16px}.page{width:min(100%,570px);min-height:490px;text-align:center;display:none;flex-direction:column;align-items:center;justify-content:center;padding:34px 24px;animation:appear .7s ease both}.page.active{display:flex}@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}.art{font-size:clamp(65px,15vw,100px);line-height:1.2;filter:drop-shadow(0 8px 8px #806a3b18);margin-bottom:18px}.small{font-size:14px;letter-spacing:.04em;color:#8a7b8b;margin:8px 0 12px}.headline{font-size:clamp(27px,7vw,38px);margin:8px 0 12px;color:#594a67}.sub{font-size:17px;line-height:1.7;max-width:420px;color:#817184;margin:0 auto 22px}.dots{display:flex;gap:8px;margin:14px 0 20px}.dots span{width:7px;height:7px;border-radius:50%;background:#e7d9d2}.dots span.on{background:#d78da7;width:21px;border-radius:9px}button{border:0;border-radius:999px;padding:13px 24px;background:#d995ad;color:white;font-size:15px;font-weight:600;letter-spacing:.02em;cursor:pointer;box-shadow:0 7px 18px #c77c9630;transition:transform .2s,box-shadow .2s}button:hover{transform:translateY(-2px);box-shadow:0 10px 22px #c77c9640}button.secondary{background:#fff;border:1px solid #ead8dc;color:#8b7181;box-shadow:none}.envelope{width:190px;height:130px;background:#f5d34e;border-radius:12px;position:relative;margin:16px auto 24px;box-shadow:0 14px 25px #b18d2d25;cursor:pointer;display:grid;place-items:center;transition:transform .3s}.envelope:hover{transform:translateY(-5px) rotate(-2deg)}.envelope:before{content:'';position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#e9bd35 50% 51%,transparent 52%),linear-gradient(35deg,transparent 49%,#ffdf68 50% 51%,transparent 52%);border-radius:12px}.seal{position:relative;z-index:1;width:36px;height:36px;background:#e56f75;color:white;border-radius:50%;display:grid;place-items:center;font-size:19px;box-shadow:0 3px 7px #9c642b35}.letter{background:#fffef6;border:1px solid #f0e8cb;border-radius:18px;padding:26px 25px;text-align:left;box-shadow:0 15px 40px #a78e5b18;width:min(100%,440px);transform:rotate(-1deg)}.letter h2{font-size:23px;margin:0 0 15px;color:#5c4b69}.letter p{font-size:16px;line-height:1.8;color:#75677a;margin:0 0 13px}.signature{text-align:right;font-style:italic;color:#ba7893;margin-top:18px}.sparkle{font-size:22px;margin-top:12px}.footer{font:12px Arial,sans-serif;color:#b3a5a7;margin-top:20px}.final-buttons{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.tiny{font:12px Arial,sans-serif;color:#a595a2;margin-top:14px}
-</style></head><body>
+:root {
+  --cream:#fff9e8;
+  --ink:#51445d;
+  --pink:#f3a9bd;
+  --blue:#a9d8df;
+  --gold:#f5d36b;
+  --soft:#fffdf5;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),
+  linear-gradient(135deg,#fff9e9,#fff5db);
+  font-family:Georgia,'Times New Roman',serif;
+  color:var(--ink);
+  overflow-x:hidden;
+}
+
+.hearts {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:0;
+}
+
+.heart {
+  position:absolute;
+  bottom:-40px;
+  opacity:.55;
+  animation:float linear infinite;
+  font-size:18px;
+}
+
+@keyframes float {
+  to { transform:translateY(-115vh) rotate(25deg);opacity:0; }
+}
+
+main {
+  position:relative;
+  z-index:1;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:28px 16px;
+}
+
+.page {
+  width:min(100%,570px);
+  min-height:490px;
+  text-align:center;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:34px 24px;
+  animation:appear .7s ease both;
+}
+
+.page.active { display:flex; }
+
+@keyframes appear {
+  from { opacity:0;transform:translateY(14px); }
+  to { opacity:1;transform:translateY(0); }
+}
+
+.bubu-photo {
+  width:min(230px,75vw);
+  height:190px;
+  object-fit:contain;
+  margin:8px auto 18px;
+  border-radius:20px;
+  filter:drop-shadow(0 7px 10px #806a3b20);
+}
+
+.art {
+  font-size:clamp(65px,15vw,100px);
+  line-height:1.2;
+  filter:drop-shadow(0 8px 8px #806a3b18);
+  margin-bottom:18px;
+}
+
+.small {
+  font-size:14px;
+  letter-spacing:.04em;
+  color:#8a7b8b;
+  margin:8px 0 12px;
+}
+
+.headline {
+  font-size:clamp(27px,7vw,38px);
+  margin:8px 0 12px;
+  color:#594a67;
+}
+
+.sub {
+  font-size:17px;
+  line-height:1.7;
+  max-width:420px;
+  color:#817184;
+  margin:0 auto 22px;
+}
+
+button {
+  border:0;
+  border-radius:999px;
+  padding:13px 24px;
+  background:#d995ad;
+  color:white;
+  font-size:15px;
+  font-weight:600;
+  letter-spacing:.02em;
+  cursor:pointer;
+  box-shadow:0 7px 18px #c77c9630;
+  transition:transform .2s,box-shadow .2s;
+}
+
+button:hover {
+  transform:translateY(-2px);
+  box-shadow:0 10px 22px #c77c9640;
+}
+
+button.secondary {
+  background:#fff;
+  border:1px solid #ead8dc;
+  color:#8b7181;
+  box-shadow:none;
+}
+
+.envelope {
+  width:190px;
+  height:130px;
+  background:#f5d34e;
+  border-radius:12px;
+  position:relative;
+  margin:16px auto 24px;
+  box-shadow:0 14px 25px #b18d2d25;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  transition:transform .3s;
+}
+
+.envelope:hover {
+  transform:translateY(-5px) rotate(-2deg);
+}
+
+.envelope:before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(145deg,transparent 49%,#e9bd35 50% 51%,transparent 52%),
+    linear-gradient(35deg,transparent 49%,#ffdf68 50% 51%,transparent 52%);
+  border-radius:12px;
+}
+
+.seal {
+  position:relative;
+  z-index:1;
+  width:36px;
+  height:36px;
+  background:#e56f75;
+  color:white;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:19px;
+  box-shadow:0 3px 7px #9c642b35;
+}
+
+.letter {
+  background:#fffef6;
+  border:1px solid #f0e8cb;
+  border-radius:18px;
+  padding:26px 25px;
+  text-align:left;
+  box-shadow:0 15px 40px #a78e5b18;
+  width:min(100%,440px);
+  transform:rotate(-1deg);
+}
+
+.letter h2 {
+  font-size:23px;
+  margin:0 0 15px;
+  color:#5c4b69;
+}
+
+.letter p {
+  font-size:16px;
+  line-height:1.8;
+  color:#75677a;
+  margin:0 0 13px;
+}
+
+.signature {
+  text-align:right;
+  font-style:italic;
+  color:#ba7893;
+  margin-top:18px;
+}
+
+.sparkle { font-size:22px;margin-top:12px; }
+
+.footer {
+  font:12px Arial,sans-serif;
+  color:#b3a5a7;
+  margin-top:20px;
+}
+
+.final-buttons {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.tiny {
+  font:12px Arial,sans-serif;
+  color:#a595a2;
+  margin-top:14px;
+}
+</style>
+</head>
+
+<body>
+
 <div class="hearts" id="hearts"></div>
+
 <main>
-<section class="page active" id="p0"><div class="small">A LITTLE NOTE FOR YOU ✨</div><div class="art">🧸💗🧸</div><h1 class="headline">Hey, Asha...</h1><p class="sub">I made a little something for you. Please take a moment to read it. 💌</p><button onclick="go(1)">Open this little surprise</button><div class="footer">made with a little courage & a lot of care</div></section>
-<section class="page" id="p1"><div class="art">🥺💞</div><h1 class="headline">I Know I Hurt You</h1><p class="sub">I keep thinking about what happened. I know my words or actions may have hurt you, and I'm truly sorry.</p><button onclick="go(2)">Next 💗</button></section>
-<section class="page" id="p2"><div class="art">🐻‍❄️💗</div><h1 class="headline">You Mean a Lot</h1><p class="sub">Your friendship matters to me, Asha. I never wanted to make you feel upset, unappreciated, or hurt.</p><button onclick="go(3)">One more thing…</button></section>
-<section class="page" id="p3"><div class="art">🐼🌷</div><h1 class="headline">I'm Truly Sorry</h1><p class="sub">I won't pretend that a website can fix everything. I just want you to know that I mean this apology, and I'll try to do better.</p><button onclick="go(4)">There's a letter for you 💌</button></section>
-<section class="page" id="p4"><p class="small">I wanted to say this the right way. Here it goes…</p><div class="envelope" role="button" tabindex="0" aria-label="Open the letter" onclick="openLetter()" onkeydown="if(event.key==='Enter'||event.key===' ')openLetter()"><div class="seal">♥</div></div><h1 class="headline" style="font-size:24px">A little letter for Asha</h1><p class="sub">Tap the envelope to unseal it.</p><button onclick="openLetter()">Unseal it 💌</button></section>
-<section class="page" id="p5"><div class="letter"><h2>Hi Asha, 💙</h2><p>I know I may have hurt you, and I'm genuinely sorry. You didn't deserve to feel that way.</p><p>I value you and our friendship more than I probably say. I can't change what happened, but I can take responsibility for it and make a real effort to do better.</p><p>Please take all the time you need. I don't want to pressure you to forgive me. I just wanted you to know that this apology comes from my heart.</p><p>Thank you for being you. I hope, when you're ready, we can talk and make things better. 🫶</p><div class="signature">With care, always 💗</div></div><div class="sparkle">✨ 🌷 ✨</div><p class="sub" style="margin:12px auto 18px">No pressure, Asha. Just a sincere sorry.</p><div class="final-buttons">
-  <button onclick="celebrate()">I accept your sorry 💗</button>
-  <button class="secondary" onclick="notConvinced()">Not convinced</button>
-  <button class="secondary" onclick="go(0)">Read again</button>
-</div>
-<div class="tiny" id="hug"></div></section>
+
+<!-- PAGE 1 -->
+<section class="page active" id="p0">
+  <div class="small">A LITTLE NOTE FOR YOU ✨</div>
+  <img class="bubu-photo"
+  src="https://getbubududu.com/wp-content/uploads/2023/09/Get-Bubu-Dudu-store.png"
+  alt="Bubu and Dudu hugging"
+  onerror="this.style.display='none'">
+  <h1 class="headline">Hey, Asha...</h1>
+  <p class="sub">I made a little something for you. Please take a moment to read it. 💌</p>
+  <button onclick="go(1)">Open this little surprise</button>
+  <div class="footer">made with a little courage & a lot of care</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p1">
+  <img class="bubu-photo"
+  src="https://ih1.redbubble.net/image.5550995974.1875/st%2Csmall%2C507x507-pad%2C600x600%2Cf8f8f8.jpg"
+  alt="Bubu and Dudu cuddling"
+  onerror="this.style.display='none'">
+  <h1 class="headline">I Know I Hurt You</h1>
+  <p class="sub">I keep thinking about what happened. I know my words or actions may have hurt you, and I'm truly sorry.</p>
+  <button onclick="go(2)">Next 💗</button>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p2">
+  <img class="bubu-photo"
+  src="https://ih1.redbubble.net/image.5529423158.6508/bg%2Cf8f8f8-flat%2C750x%2C075%2Cf-pad%2C750x1000%2Cf8f8f8.jpg"
+  alt="Bubu and Dudu sleeping together"
+  onerror="this.style.display='none'">
+  <h1 class="headline">You Mean a Lot</h1>
+  <p class="sub">Your friendship matters to me, Asha. I never wanted to make you feel upset, unappreciated, or hurt.</p>
+  <button onclick="go(3)">One more thing…</button>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="p3">
+  <img class="bubu-photo"
+  src="https://media.tenor.com/Nz-TwTEYuFgAAAAe/bubu-dudu-good-night.png"
+  alt="Bubu and Dudu"
+  onerror="this.style.display='none'">
+  <h1 class="headline">I'm Truly Sorry</h1>
+  <p class="sub">I won't pretend that a website can fix everything. I just want you to know that I mean this apology, and I'll try to do better.</p>
+  <button onclick="go(4)">There's a letter for you 💌</button>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p4">
+  <p class="small">I wanted to say this the right way. Here it goes…</p>
+  <img class="bubu-photo"
+  src="https://ih1.redbubble.net/image.5411409827.5045/st%2Csmall%2C507x507-pad%2C600x600%2Cf8f8f8.u2.webp"
+  alt="Bubu and Dudu hugging"
+  onerror="this.style.display='none'">
+  <div class="envelope" role="button" tabindex="0"
+  aria-label="Open the letter"
+  onclick="openLetter()"
+  onkeydown="if(event.key==='Enter'||event.key===' ')openLetter()">
+    <div class="seal">♥</div>
+  </div>
+  <h1 class="headline" style="font-size:24px">A little letter for Asha</h1>
+  <p class="sub">Tap the envelope to unseal it.</p>
+  <button onclick="openLetter()">Unseal it 💌</button>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="p5">
+  <img class="bubu-photo"
+  src="https://getbubududu.com/wp-content/uploads/2023/09/Get-Bubu-Dudu-store.png"
+  alt="Bubu and Dudu together"
+  onerror="this.style.display='none'">
+
+  <div class="letter">
+    <h2>Hi Asha, 💙</h2>
+    <p>I know I may have hurt you, and I'm genuinely sorry. You didn't deserve to feel that way.</p>
+    <p>I value you and our friendship more than I probably say. I can't change what happened, but I can take responsibility for it and make a real effort to do better.</p>
+    <p>Please take all the time you need. I don't want to pressure you to forgive me. I just wanted you to know that this apology comes from my heart.</p>
+    <p>Thank you for being you. I hope, when you're ready, we can talk and make things better. 🫶</p>
+    <div class="signature">With care, always 💗</div>
+  </div>
+
+  <div class="sparkle">✨ 🌷 ✨</div>
+  <p class="sub" style="margin:12px auto 18px">No pressure, Asha. Just a sincere sorry.</p>
+
+  <div class="final-buttons">
+    <button onclick="celebrate()">I accept your sorry 💗</button>
+    <button class="secondary" onclick="notConvinced()">Not convinced</button>
+    <button class="secondary" onclick="go(0)">Read again</button>
+  </div>
+
+  <div class="tiny" id="hug"></div>
+</section>
+
 </main>
+
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
 <script>
-// Owner setup required: add your EmailJS public key, service ID, and template ID.
-// Never place an EmailJS private key or email-account password in this file.
+// EmailJS configuration
 const EMAILJS_PUBLIC_KEY = 'pCqUJjKgp-0sul6Gp';
 const EMAILJS_SERVICE_ID = 'service_vbu0lmv';
 const EMAILJS_TEMPLATE_ID = 'template_lse4kux';
 const YOUR_EMAIL = 'gb32095@gmail.com';
 const ASHA_EMAIL = 'rocksbharat227@gmail.com';
 
-let current=0;function go(n){document.getElementById('p'+current).classList.remove('active');current=n;document.getElementById('p'+current).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}function openLetter(){go(5)}
-function notConvinced(){
-  document.getElementById('hug').textContent =
-    'That is okay, Asha. I understand trust takes time. I will show you through my actions, not just words. 💗';
+let current=0;
+
+function go(n) {
+  document.getElementById('p'+current).classList.remove('active');
+  current=n;
+  document.getElementById('p'+current).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
 }
-async function celebrate(){
+
+function openLetter() {
+  go(5);
+}
+
+function notConvinced() {
+  document.getElementById('hug').textContent =
+  'That is okay, Asha. I understand trust takes time. I will show you through my actions, not just words. 💗';
+}
+
+async function celebrate() {
   const status=document.getElementById('hug');
   const button=document.querySelector('#p5 .final-buttons button');
+
   const configured=[EMAILJS_PUBLIC_KEY,EMAILJS_SERVICE_ID,EMAILJS_TEMPLATE_ID]
     .every(v=>v && !v.startsWith('YOUR_'));
-  if(!configured){
+
+  if(!configured) {
     status.textContent='The acceptance button works, but email alerts still need EmailJS setup.';
     return;
   }
+
   button.disabled=true;
   status.textContent='Sending your acceptance notification… 💌';
-  try{
-    if (typeof emailjs === 'undefined') {
-      throw new Error('EmailJS library did not load. Check your internet connection and open the page in a normal browser.');
+
+  try {
+    if(typeof emailjs==='undefined') {
+      throw new Error('EmailJS library did not load. Check your internet connection.');
     }
+
     emailjs.init({publicKey:EMAILJS_PUBLIC_KEY});
+
     const senderEmail = {
       subject:'Asha accepted your apology! 💗',
       message:'Asha accepted your apology on the website. 💗',
       from_name:'Asha apology website',
       to_email:YOUR_EMAIL
     };
-    const ashaEmail = {
-      subject:'Thank you for accepting my apology! 💗',
-      message:'Thank you for accepting my apology. It means a lot to me. 💗',
-      from_name:'Your friend',
-      to_email:ASHA_EMAIL
-    };
-    await emailjs.send(EMAILJS_SERVICE_ID,EMAILJS_TEMPLATE_ID,senderEmail);
-    await emailjs.send(EMAILJS_SERVICE_ID,'template_yecj0it',{to_email:ASHA_EMAIL});
+
+    await emailjs.send(
+      EMAILJS_SERVICE_ID,
+      EMAILJS_TEMPLATE_ID,
+      senderEmail
+    );
+
+    await emailjs.send(
+      EMAILJS_SERVICE_ID,
+      'template_yecj0it',
+      {to_email:ASHA_EMAIL}
+    );
+
     status.textContent='Thank you for accepting my apology, Asha! 💗 Both email notifications were sent.';
-    for(let i=0;i<18;i++){
-      let e=document.createElement('span');e.textContent=['💗','💕','✨','🌷'][i%4];
+
+    for(let i=0;i<18;i++) {
+      let e=document.createElement('span');
+      e.textContent=['💗','💕','✨','🌷'][i%4];
       e.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:${65+Math.random()*25}vh;font-size:${18+Math.random()*20}px;z-index:9;pointer-events:none;animation:pop 1.8s ease-out forwards`;
-      document.body.appendChild(e);setTimeout(()=>e.remove(),1900);
+      document.body.appendChild(e);
+      setTimeout(()=>e.remove(),1900);
     }
-  }catch(err){
+
+  } catch(err) {
     console.error('EmailJS notification failed:',err);
-    const reason = err && (err.text || err.message) ? (err.text || err.message) : String(err);
-    status.textContent='Email sending failed: ' + reason;
-  }finally{button.disabled=false;}
-}let style=document.createElement('style');style.textContent='@keyframes pop{to{transform:translateY(-180px) rotate(35deg);opacity:0}}';document.head.appendChild(style);
-const holder=document.getElementById('hearts');for(let i=0;i<22;i++){let h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✦','💕'][i%4];h.style.left=Math.random()*100+'%';h.style.animationDuration=(9+Math.random()*12)+'s';h.style.animationDelay=(-Math.random()*18)+'s';h.style.fontSize=(12+Math.random()*16)+'px';h.style.color=['#e9a4b8','#a9d8df','#e9c76d'][i%3];holder.appendChild(h)}
-</script><!-- EmailJS template: recipient field {{to_email}}, subject {{subject}},
-     body includes {{message}}. Configure and test the EmailJS service before publishing. -->
-</body></html>
+    const reason=err && (err.text || err.message)
+      ? (err.text || err.message)
+      : String(err);
+    status.textContent='Email sending failed: '+reason;
+
+  } finally {
+    button.disabled=false;
+  }
+}
+
+let style=document.createElement('style');
+style.textContent='@keyframes pop{to{transform:translateY(-180px) rotate(35deg);opacity:0}}';
+document.head.appendChild(style);
+
+const holder=document.getElementById('hearts');
+
+for(let i=0;i<22;i++) {
+  let h=document.createElement('span');
+  h.className='heart';
+  h.textContent=['♡','♥','✦','💕'][i%4];
+  h.style.left=Math.random()*100+'%';
+  h.style.animationDuration=(9+Math.random()*12)+'s';
+  h.style.animationDelay=(-Math.random()*18)+'s';
+  h.style.fontSize=(12+Math.random()*16)+'px';
+  h.style.color=['#e9a4b8','#a9d8df','#e9c76d'][i%3];
+  holder.appendChild(h);
+}
+</script>
+
+</body>
+</html>
